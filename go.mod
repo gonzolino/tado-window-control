@@ -6,7 +6,7 @@ require (
 	cloud.google.com/go/secretmanager v1.25.0
 	github.com/gonzolino/gotado/v2 v2.3.1
 	golang.org/x/oauth2 v0.38.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.86.0
 )
 
 require (
